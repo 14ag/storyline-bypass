@@ -1,6 +1,5 @@
 ![Banner](https://raw.githubusercontent.com/14ag/storyline-bypass/banner/banner.webp)
 
-![Banner](./assets/banner.webp)
 
 
 this is an extension that skips all the animation delays which are gated behind the audio
